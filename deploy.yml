@@ -6,5 +6,5 @@
   roles:
     - centos_utilities
     - docker
-    # - percona
     - mysql
+    - awscli

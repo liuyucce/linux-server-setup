@@ -1,0 +1,14 @@
+---
+- name: Install basic tools
+  become: true
+  apt:
+    name: "{{ debian_tools }}"
+    state: present
+    update_cache: yes
+
+- name: Add user to sudo group
+  become: true
+  user:
+    name: "{{ user }}"
+    groups: sudo
+    append: yes

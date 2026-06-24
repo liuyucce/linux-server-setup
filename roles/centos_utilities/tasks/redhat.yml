@@ -1,0 +1,14 @@
+---
+- name: Install basic tools
+  become: true
+  become_method: su
+  yum:
+    name: "{{ tools }}"
+    state: present
+
+- name: Add user to wheel group
+  become: true
+  user:
+    name: "{{ user }}"
+    groups: wheel
+    append: yes

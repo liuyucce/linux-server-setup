@@ -1,25 +1,6 @@
 ---
-# vars file for docker
-user: yuchen
-removedep:
-  - docker
-  - docker-client
-  - docker-client-latest
-  - docker-common
-  - docker-latest
-  - docker-latest-logrotate
-  - docker-logrotate
-  - docker-engine
-  - docker.io
-  - containerd
-  - runc
-packagesdep:
-  - git
-  - ca-certificates
-  - wget
-  - gnupg2
-  - curl
-dockerengine:
-  - docker-ce
-  - docker-ce-cli
-  - containerd.io
+# Pinned versions for Debian (centre/production)
+docker_debian_version: "5:29.5.2-1~debian.12~bookworm"
+containerd_debian_version: "2.2.4-1~debian.12~bookworm"
+buildx_debian_version: "0.34.1-1~debian.12~bookworm"
+compose_debian_version: "5.1.4-1~debian.12~bookworm"

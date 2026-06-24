@@ -1,7 +1,6 @@
 Add host variable files
-host_vars/dev_server.yml
-host_vars/staging_server.yml
-host_vars/production_server.yml
+host_vars/dev.yml
+host_vars/centre.yml
 
 Create ansible_become_password
 ansible-vault encrypt_string --vault-password-file .vault_pass '<password>' --name 'ansible_become_password'
